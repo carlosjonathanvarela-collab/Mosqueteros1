@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Mexicano - Auténtica Comida Mexicana</title>
+    <meta name="description" content="Disfruta de la auténtica comida mexicana con los mejores sabores tradicionales. Enchiladas, pozole, chilaquiles y más.">
+    <meta name="keywords" content="comida mexicana, restaurante, enchiladas, pozole, chilaquiles, cochinita pibil">
+    <meta property="og:title" content="Sabor Mexicano - Auténtica Comida Mexicana">
+    <meta property="og:description" content="Disfruta de la auténtica comida mexicana con los mejores sabores tradicionales">
+    <meta name="twitter:title" content="Sabor Mexicano - Auténtica Comida Mexicana">
+    <meta name="twitter:description" content="Disfruta de la auténtica comida mexicana con los mejores sabores tradicionales">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #DC2626;
+            --secondary-color: #7C3AED;
+            --accent-color: #A855F7;
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+            --bg-light: #FEF2F2;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--text-dark);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-full font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300;
+        }
+        
+        .btn-secondary {
+            @apply px-6 py-3 bg-[var(--secondary-color)] text-white rounded-full font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300;
+        }
+        
+        .card {
+            @apply bg-white rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 overflow-hidden;
+        }
+        
+        .section-title {
+            @apply text-4xl md:text-5xl font-bold text-center mb-4 text-[var(--text-dark)];
+        }
+        
+        .section-subtitle {
+            @apply text-lg text-center text-[var(--text-light)] mb-12 max-w-2xl mx-auto;
+        }
+    }
+
+    @layer utilities {
+        .gradient-primary {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+        
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+    }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Navbar.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/MenuCard.js"></script>
+    <script type="text/babel" src="components/MenuSection.js"></script>
+    <script type="text/babel" src="components/OfferCard.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="components/WhatsAppButton.js"></script>
+    <script type="text/babel" src="data/menuData.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
